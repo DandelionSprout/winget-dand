@@ -437,6 +437,7 @@
 * * VoiceOver Kit / iPodVoiceOver (Set iTunes as a dependency)
 * Ubisoft Sharpmake
 * Visual Studio Installer standalone (Use the same InstallerUrl as Visual Studio Community, with the parameters `--installerOnly --quiet --norestart`)
+* Microsoft Administrative Templates (.admx) for Windows Server 2025
 
 ## I cannot in good spirit add these due to my personal conscience, but I wouldn't stop others from adding them:
 * Microsoft.Services.Store.Engagement (I'm in the adblocking community for a reason)
