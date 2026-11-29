@@ -186,6 +186,7 @@
 * PeaZip Configuration
 * OneNote Virtual Printer
 * Microsoft.OneDrive.Photos
+* NESticle
 
 ## Can't be silently installed:
 | App | Cause (if specific) | PackageUrl | Had pkgs PR
