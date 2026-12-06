@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Techaro.Anubis
+PackageVersion: 1.28.2
+ReleaseDate: 2026-08-23
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/TecharoHQ/anubis/releases/download/v1.28.2/anubis-1.28.2-windows-amd64.msi
+  InstallerSha256: 5D9FBAE91DDF1AD03D9EADC6EBA6FD226D47EFEB7BAA22A0225BA180DC15AC26
+  InstallerType: msi
+  ProductCode: '{3D9D4C62-6433-52FC-B483-5AC15C298C4B}'
+- Architecture: arm64
+  InstallerUrl: https://github.com/TecharoHQ/anubis/releases/download/v1.28.2/anubis-1.28.2-windows-arm64.msi
+  InstallerSha256: 4512ED25583AAE739AC43045491DB9DD93E23D203AA6F38179F8C1D5DE816CE0
+  InstallerType: msi
+  ProductCode: '{39115083-4889-5740-A183-CE1B378D3079}'
+ManifestType: installer
+ManifestVersion: 1.28.0
