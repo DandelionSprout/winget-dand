@@ -439,7 +439,7 @@
 * Probably some stuff from `https://swcatalog•apple•com/content/catalogs/others/index-windows-1•sucatalog•gz`
 * * [VoiceOver Kit / iPodVoiceOver](https://github.com/DandelionSprout/winget-dand/tree/main/manifests/a/Apple/iPodVoiceOver) (Set iTunes as a dependency)
 * [Ubisoft Sharpmake](https://github.com/DandelionSprout/winget-dand/tree/main/manifests/u/Ubisoft/Sharpmake)
-* Visual Studio Installer standalone (Use the same InstallerUrl as Visual Studio Community, with the parameters `--installerOnly --quiet --norestart`)
+* [Visual Studio Installer standalone](https://github.com/DandelionSprout/winget-dand/tree/main/manifests/m/Microsoft/VisualStudio/Installer) (Use the same InstallerUrl as Visual Studio Community, with the parameters `--installerOnly --quiet --norestart`)
 * Microsoft Administrative Templates (.admx) for Windows Server 2025
 
 ## I cannot in good spirit add these due to my personal conscience, but I wouldn't stop others from adding them:
