@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Microsoft.PowerShell.FXDependentWinDesktop
+PackageVersion: 7.7.0
+PackageLocale: en
+Publisher: Microsoft
+PackageName: PowerShell (FXDependent WinDesktop)
+PackageUrl: https://github.com/PowerShell/PowerShell
+License: MIT
+ShortDescription: fff
+Description: |
+  Notes:
+
+  • This app will likely conflict with quite a lot of PATH things on a typical Windows 11 ≥25H2 installation, so it will probably be necessary to edit PATH accordingly post-installation.
+  • The FXDependent versions of PowerShell are only known to be x64 architecture.
+Moniker: powershellfxdwd
+Tags:
+- powershell-fx-dependent-windows-desktop
+- powershellfxdependentwindowsdesktop
+- pwsh-fx-dependent-windows-desktop
+- pwshfxdependentwindowsdesktop
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

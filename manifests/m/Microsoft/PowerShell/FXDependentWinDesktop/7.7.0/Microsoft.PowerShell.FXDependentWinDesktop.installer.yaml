@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Microsoft.PowerShell.FXDependentWinDesktop
+PackageVersion: 7.7.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: pwsh.exe
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/PowerShell/PowerShell/releases/download/v7.7.0/PowerShell-7.7.0-win-fxdependentWinDesktop.zip
+  InstallerSha256: F9EEDC5DA570347F2C9E3E7BAFB34596B2D695F5AD29120D0D98D86E363596F0
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.DotNet.Runtime.11
+ManifestType: installer
+ManifestVersion: 1.28.0
