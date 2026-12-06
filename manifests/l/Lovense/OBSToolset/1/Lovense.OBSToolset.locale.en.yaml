@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Lovense.OBSToolset
+PackageVersion: 1.0.0.0
+PackageLocale: en
+# Publisher: Hytto
+PackageName: Lovense OBS Toolset
+# PackageUrl: https://www.lovense.com/cam-model/guides/Written-Guides/Installation-Guides/Lovense-OBS-Toolset
+# License: Freeware
+# ShortDescription: fff
+# Moniker: lovenseobstoolset
+# Tags:
+# - lovense-obs-toolset
+# - obs-studio-plugin
+# - obsstudioplugin
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

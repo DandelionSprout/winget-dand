@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+# For whatever fucking reason, running "winget show -m Lovense.OBSToolset" insists on claiming "[YAML:Reader] control characters are not allowed [2] at 4" no fucking matter what, despite the manifest quite obviously working.
+
+PackageIdentifier: Lovense.OBSToolset
+PackageVersion: 1.0.0.0
+InstallerType: nullsoft
+ProductCode: "Lovense OBS Toolset"
+AppsAndFeaturesEntries:
+- ProductCode: "Lovense OBS Toolset"
+Installers:
+- Architecture: x64
+  InstallerUrl: https://cdn.hytto.com/files/apps/cam/obs/Lovense_OBS_Toolset_x64.exe
+  InstallerSha256: 2BCDEE87DBE68BF0F73FD57DD34B4AC4ED62B0BB0CE555045D7E3B0FB0632706
+ - Architecture: x86
+   InstallerUrl: https://cdn.hytto.com/files/apps/cam/obs/Lovense_OBS_Toolset_x32.exe
+   InstallerSha256: 3802ed34271bd21406061f7176707c414f76a7a4848060bbd78d5d5421f99daa
+Dependencies:
+   PackageDependencies:
+   - PackageIdentifier: OBSProject.OBSStudio
+ManifestType: installer
+ManifestVersion: 1.28.0
