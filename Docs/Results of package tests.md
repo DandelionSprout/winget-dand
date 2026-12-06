@@ -431,11 +431,11 @@
 
 ## Would likely work, hadn't Winget been dead (2020-26, rest in peace):
 * Stream Master
-* 'Vense OBS Plugin
+* ['Vense OBS Plugin](https://github.com/DandelionSprout/winget-dand/tree/main/manifests/l/Lovense/OBSToolset)
 * Optimized-azerty-win springcomp
 * Microsoft.Windows.Console.ConPTY, as seen in the Microsoft Terminal repo (There's probably not all that big of a market for what is simply Command Prompt, though weirder things have happened)
-* PowerShell FxDependentWinDesktop/FxDependent (Set Microsoft.DotNet.Runtime.11(.x64) as a dependency. Pkgs have also locked off the PowerShell namespace because they couldn't handle that I know much better in every way than Team PowerShell.)
-* Anubis TecharoHQ
+* PowerShell [FxDependentWinDesktop](https://github.com/DandelionSprout/winget-dand/tree/main/manifests/m/Microsoft/PowerShell/FXDependentWinDesktop)/FxDependent (Set Microsoft.DotNet.Runtime.11(.x64) as a dependency. Pkgs have also locked off the PowerShell namespace because they couldn't handle that I know much better in every way than Team PowerShell.)
+* [Anubis TecharoHQ](https://github.com/DandelionSprout/winget-dand/tree/main/manifests/t/Techaro/Anubis)
 * Probably some stuff from `https://swcatalog•apple•com/content/catalogs/others/index-windows-1•sucatalog•gz`
 * * VoiceOver Kit / iPodVoiceOver (Set iTunes as a dependency)
 * Ubisoft Sharpmake
