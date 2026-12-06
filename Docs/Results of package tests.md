@@ -425,6 +425,8 @@
 * Gammu standard (Set ShiningLight.OpenSSL.LTS.Light as a dependency)
 * AcerSense
 * ASUS "Utility supports MFP (Multi-function Peripheral, MFP or All-in-One Printer)"
+* Ventris bquenin
+* Microsoft Copilot, the actual one (The ESRP bot, and whoever the hell is running it, are idiots who can't grasp suited opportunities if it was a matter of life and death)
 
 ## Would likely work, hadn't Winget been dead (2020-26, rest in peace):
 * Stream Master
