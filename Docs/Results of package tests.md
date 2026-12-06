@@ -438,7 +438,7 @@
 * [Anubis TecharoHQ](https://github.com/DandelionSprout/winget-dand/tree/main/manifests/t/Techaro/Anubis)
 * Probably some stuff from `https://swcatalog•apple•com/content/catalogs/others/index-windows-1•sucatalog•gz`
 * * [VoiceOver Kit / iPodVoiceOver](https://github.com/DandelionSprout/winget-dand/tree/main/manifests/a/Apple/iPodVoiceOver) (Set iTunes as a dependency)
-* Ubisoft Sharpmake
+* [Ubisoft Sharpmake](https://github.com/DandelionSprout/winget-dand/tree/main/manifests/u/Ubisoft/Sharpmake)
 * Visual Studio Installer standalone (Use the same InstallerUrl as Visual Studio Community, with the parameters `--installerOnly --quiet --norestart`)
 * Microsoft Administrative Templates (.admx) for Windows Server 2025
 
