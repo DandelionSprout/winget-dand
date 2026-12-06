@@ -427,14 +427,14 @@
 * ASUS "Utility supports MFP (Multi-function Peripheral, MFP or All-in-One Printer)"
 * Ventris bquenin
 * Microsoft Copilot, the actual one (The ESRP bot, and whoever the hell is running it, are idiots who can't grasp suited opportunities if it was a matter of life and death)
+* FreeDOS certain apps: FDISK, Format, Label, Move, xcopy, probably more
 
 ## Would likely work, hadn't Winget been dead (2020-26, rest in peace):
 * Stream Master
 * 'Vense OBS Plugin
 * Optimized-azerty-win springcomp
 * Microsoft.Windows.Console.ConPTY, as seen in the Microsoft Terminal repo (There's probably not all that big of a market for what is simply Command Prompt, though weirder things have happened)
-* FreeDOS certain apps: FDISK, Format, Label, Move, xcopy, probably more
-* PowerShell FxDependentWinDesktop/FxDependent (Set Microsoft.DotNet.Runtime.11(.x64) as a dependency. Pkgs have also locked off the PowerShell namespace because they couldn't handle that I know better than Team PowerShell.)
+* PowerShell FxDependentWinDesktop/FxDependent (Set Microsoft.DotNet.Runtime.11(.x64) as a dependency. Pkgs have also locked off the PowerShell namespace because they couldn't handle that I know much better in every way than Team PowerShell.)
 * Anubis TecharoHQ
 * Probably some stuff from `https://swcatalog•apple•com/content/catalogs/others/index-windows-1•sucatalog•gz`
 * * VoiceOver Kit / iPodVoiceOver (Set iTunes as a dependency)
