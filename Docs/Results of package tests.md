@@ -292,6 +292,7 @@
 * Bitwarden Web Self-Hosted (Its only executable is an icons-font)
 * Nvidia 3DVision USB Driver (Focus should be given to nv3d-vision-restoration, `https://github.com/pancreations/nv3d-vision-restoration`, instead)
 * AirMac (Exact clone of AirPort)
+* Optimized-azerty-win springcomp (I have to presume that Microsoft is right about [it being in ≥24H2](https://learn.microsoft.com/en-us/globalization/keyboards/azerty_english).)
 
 ## App doesn't work or is incomprehensible:
 * Abdi-Suufi.WeatherApp
@@ -436,7 +437,6 @@
 ## Would likely work, hadn't Winget been dead (2020-26, rest in peace):
 * Stream Master
 * ['Vense OBS Plugin](https://github.com/DandelionSprout/winget-dand/tree/main/manifests/l/Lovense/OBSToolset)
-* Optimized-azerty-win springcomp
 * Microsoft.Windows.Console.ConPTY, as seen in the Microsoft Terminal repo (There's probably not all that big of a market for what is simply Command Prompt, though weirder things have happened)
 * PowerShell [FxDependentWinDesktop](https://github.com/DandelionSprout/winget-dand/tree/main/manifests/m/Microsoft/PowerShell/FXDependentWinDesktop)/FxDependent (Set Microsoft.DotNet.Runtime.11(.x64) as a dependency. Pkgs have also locked off the PowerShell namespace because they couldn't handle that I know much better in every way than Team PowerShell.)
 * [Anubis TecharoHQ](https://github.com/DandelionSprout/winget-dand/tree/main/manifests/t/Techaro/Anubis)
