@@ -137,7 +137,7 @@
 * * NVIDIA Texture Tools Exporter (Installer is behind a login wall)
 * * NVIDIA FrameView SDK (No currently known standalone installer URLs)
 * * NVIDIA HD Audio Driver (No currently known standalone installer URLs)
-* * Nvidia.Nsight.Systems (〜30min)
+* * Nvidia.Nsight.Systems (〜30min time-expirant installer URL)
 * * NVIDIA Control Panel (AppX inside self-extracting 7Z, no currently known installer switches dedicated to it.)
 * * NVIDIA.CCCL ("No supported installer(s) found in zip archive.")
 * HP anything (Involved in [corruption that aims to destroy my home country](https://newrepublic.com/post/216672/list-white-house-ballroom-donors-trump-corruption)). Ones with other problems on top of that:
