@@ -423,7 +423,7 @@
 * GhostPCL
 * GhostXPS
 * Gammu standard (Set ShiningLight.OpenSSL.LTS.Light as a dependency)
-* AcerSense
+* AcerSense ARM64
 * ASUS "Utility supports MFP (Multi-function Peripheral, MFP or All-in-One Printer)"
 * Ventris bquenin
 * FreeDOS certain apps: FDISK, Format, Label, Move, xcopy, probably more
