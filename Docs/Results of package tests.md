@@ -60,8 +60,6 @@
 * MSI NBFoundation Service (The installer at https://github.com/xchwarze/msi is clearly unofficial)
 * Norton anything (No easily apparent installer URLs, and I can't be bothered to look deeper into URLs since it's Norton)
 * NTCore DisasMSIL (Its only .exe is a non-interactive test)
-* NVIDIA Mellanox WinOF-2 (Installer fails for no apparent reason)
-* NVIDIA Texture Tools Exporter (Installer is behind a login wall)
 * PadSense-CE (Has a hard dependency that is made by an utter dіsgustіng sсumbag of a br*ny)
 * Path of Exile 1 standalone client (Conflicting indications on whether the installer is behind a login wall or was delisted years ago)
 * PatrickGaskin.PulseAudio / pgaskin (Setup installer doesn't work; while the portable `pulseaudio•exe` fails with `../../src/pulseaudio/src/pulsecore/core-util.c: Secure directory creation not supported on this platform.`)
@@ -111,12 +109,6 @@
 * Vuze ("could not create unpack process")
 * WinDump (Has Npcap as dependency)
 * Yamaha Vocaloid (.exe is in a .zip inside a .zip)
-* HP anything (Involved in [corruption that aims to destroy my home country](https://newrepublic.com/post/216672/list-white-house-ballroom-donors-trump-corruption)). Ones with other problems on top of that:
-* * HP Detect My Device / HP Web Products Detection (Error -3)
-* * HP Documentation (No known installer URLs)
-* * HP Inc. Energy Star (No known installer URLs)
-* * HP Connection Optimizer (No apparent silent switches)
-* * HP Universal Printer Driver / Universal Printing (Can't be silently installed)
 * ♪ Bluegrams.ScreenRuler (Supposedly broke repo guidelines about SourceForge)
 * ♪ Command & Conquer: Red Alert 2 & Yuri's Revenge (Has the paid version of Red Alert 2 in a hardcoded folderpath as a dependency for silent installs)
 * ♪ GarudaLinux.FireDragon (ARM64 version has a false positive "Can't install silently" pipeline error)
@@ -139,6 +131,22 @@
 * FreeCOM by FreeDOS (Its executable has the .com file extension instead of .exe)
 * WinMerge Context Menu Package ("Windows cannot install package WinMerge_1.0.8.0_neutral__(...) because it must be installed with an external location. (0x80070032)")
 
+## Entire companies that I myself would have my doubts about:
+* NVIDIA anything (Considering the 2026 megascandal, or perhaps magascandal, it's not tempting for me to add more of their apps). Ones with other problems on top of that:
+* * NVIDIA Mellanox WinOF-2 (Installer fails for no apparent reason)
+* * NVIDIA Texture Tools Exporter (Installer is behind a login wall)
+* * NVIDIA FrameView SDK (No currently known standalone installer URLs)
+* * NVIDIA HD Audio Driver (No currently known standalone installer URLs)
+* * Nvidia.Nsight.Systems (〜30min)
+* * NVIDIA Control Panel (AppX inside self-extracting 7Z, no currently known installer switches dedicated to it.)
+* * NVIDIA.CCCL ("No supported installer(s) found in zip archive.")
+* HP anything (Involved in [corruption that aims to destroy my home country](https://newrepublic.com/post/216672/list-white-house-ballroom-donors-trump-corruption)). Ones with other problems on top of that:
+* * HP Detect My Device / HP Web Products Detection (Error -3)
+* * HP Documentation (No known installer URLs)
+* * HP Inc. Energy Star (No known installer URLs)
+* * HP Connection Optimizer (No apparent silent switches)
+* * HP Universal Printer Driver / Universal Printing (Can't be silently installed)
+
 ## No known installer URLs:
 * "Hikvision (mvu3v) MvisionUSB"
 * Altova XML-Schema Manager
@@ -156,8 +164,6 @@
 * Nahimic 2 ("All access to this object has been disabled")
 * Mono ≥6.14.1 by WineHQ
 * NinjaOne (No known installer URLs)
-* NVIDIA FrameView SDK (No currently known standalone installer URLs)
-* NVIDIA HD Audio Driver (No currently known standalone installer URLs)
 * OneDrive Photos (No known standalone installer URLs)
 * PlayStation Link PC Driver
 * Riot Client (No immediately known standalone installer URL)
@@ -337,7 +343,6 @@
 * Cricut Design Space (〜60min)
 * Game Jolt anything (24 hours)
 * ItchIO anything except its main client (1min)
-* Nvidia.Nsight.Systems (〜30min)
 * Panda3DS' nightly builds
 * Realtek anything (5min)
 * Splice Instrument (1min)
@@ -375,12 +380,11 @@
 * Microsoft Keyboard Layout Creator (Setup .exe-/.msi-s inside self-extracting 7Z)
 * ZohoCRM (Self-extracting 7Z)
 * Apple Mobile Device Support up-to-date versions (.msi inside self-extracting .7z)
-* NVIDIA Control Panel (AppX inside self-extracting 7Z, no currently known installer switches dedicated to it.)
 
 ## "No supported installer(s) found in zip archive.":
 |   |   |
 | - | - |
-| • Apache Maven<br>• DirectoryLister<br>• dxwrapper (elishacloud)<br>• FineFTP Server<br>• GNOME "atk", "gail", "gnome-common", "gnome-vfs", "goocanvas",<br>"gtkhtml", "gtksourceview", "intltool", "libcroco", and "libglade"<br>• GoldSrcModelThumbnailProvider<br>• Google.re2<br>• Gradle Distributions<br>• KeeperSecurity keeper-sdk-dotnet / PowerCommander<br>• kemnnx64<br>• Kotlin Language Server<br>• LazyDuchess.MonoPatcher<br>• LazyDuchess.TS2-Extender<br>• libsdl-org.SDL<br>• Microsoft QDK Samples<br>• Microsoft React Native WinRT<br>• Microsoft UEFI Debug Tools<br>• Microsoft.FactoryOrchestrator Service<br>• Microsoft.vc-ue-extensions<br>• Microsoft.Windows-appsample-marble-maze<br>• Microsoft.Windows-appsample-photo-editor<br>• Microsoft winget-cli-restsource<br>• Mozilla CrashReporter Symbols<br>• Npcap SDK<br>• NVDA Controller Client<br>• NVIDIA.CCCL<br>• OpenBIOS.OpenBIOS<br>• pascatl.ha-dhl<br>• PHP.PHP "Development package (SDK to develop PHP extensions)" | • PHP.PHP Debug Pack<br>• Pixel Streaming Infrastructure<br>• SignPath.CryptoProviders.Cryptoki<br>• simdjson singleheader<br>• Tiny UI Fix for The Sims 3<br>• Ultimate ASI Loader<br>• WebView2Browser<br>• windows-heic-thumbnails<br>• zlib<br>• Microsoft.OnnxRuntime<br>• Atola MultiDrive WinPE<br>• Enhanced-GPU-PV<br>• worproject "storage_v4", "aicwlan_arm64", and "rpi5-uefi"<br>• iTerm2<br>• libsdl-org.SDL<br>• Windows 10 Universal C Runtime<br>• WineD3D For Windows<br>• Mosby Rufus<br>• Samsung System Event Controller<br>• PSScriptAnalyzer<br>• PowerShellEditorServices<br>• PowerShell ConsoleGuiTools<br>• Webmin
+| • Apache Maven<br>• DirectoryLister<br>• dxwrapper (elishacloud)<br>• FineFTP Server<br>• GNOME "atk", "gail", "gnome-common", "gnome-vfs", "goocanvas",<br>"gtkhtml", "gtksourceview", "intltool", "libcroco", and "libglade"<br>• GoldSrcModelThumbnailProvider<br>• Google.re2<br>• Gradle Distributions<br>• KeeperSecurity keeper-sdk-dotnet / PowerCommander<br>• kemnnx64<br>• Kotlin Language Server<br>• LazyDuchess.MonoPatcher<br>• LazyDuchess.TS2-Extender<br>• libsdl-org.SDL<br>• Microsoft QDK Samples<br>• Microsoft React Native WinRT<br>• Microsoft UEFI Debug Tools<br>• Microsoft.FactoryOrchestrator Service<br>• Microsoft.vc-ue-extensions<br>• Microsoft.Windows-appsample-marble-maze<br>• Microsoft.Windows-appsample-photo-editor<br>• Microsoft winget-cli-restsource<br>• Mozilla CrashReporter Symbols<br>• Npcap SDK<br>• NVDA Controller Client<br>• OpenBIOS.OpenBIOS<br>• pascatl.ha-dhl<br>• PHP.PHP "Development package (SDK to develop PHP extensions)" | • PHP.PHP Debug Pack<br>• Pixel Streaming Infrastructure<br>• SignPath.CryptoProviders.Cryptoki<br>• simdjson singleheader<br>• Tiny UI Fix for The Sims 3<br>• Ultimate ASI Loader<br>• WebView2Browser<br>• windows-heic-thumbnails<br>• zlib<br>• Microsoft.OnnxRuntime<br>• Atola MultiDrive WinPE<br>• Enhanced-GPU-PV<br>• worproject "storage_v4", "aicwlan_arm64", and "rpi5-uefi"<br>• iTerm2<br>• libsdl-org.SDL<br>• Windows 10 Universal C Runtime<br>• WineD3D For Windows<br>• Mosby Rufus<br>• Samsung System Event Controller<br>• PSScriptAnalyzer<br>• PowerShellEditorServices<br>• PowerShell ConsoleGuiTools<br>• Webmin
 
 ## Hardware-/OS-dependent
 * AdtServer.msi (Requires Windows Server)
