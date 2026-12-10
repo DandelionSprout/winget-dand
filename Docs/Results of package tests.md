@@ -236,6 +236,7 @@
 | Yamaha.DM3Editor | |
 | Yamaha.MOXFRemoteEditor | | | [Yes](https://github.com/microsoft/winget-pkgs/pull/273964)
 | ZoneAlarm Free Antivirus | |
+| GIGABYTE OSD Sidekick | Gets stuck on the final prompt ("Finish") | `https://www•gigabyte•com/us/Support/Utility/Monitor` | [Issue](https://github.com/microsoft/winget-pkgs/issues/502237)
 
 * ♪ 'Vense Connect (Driver install prompt that can only be closed manually)
 * ♪ 'Vense Remote (Driver install prompt that can only be closed manually)
