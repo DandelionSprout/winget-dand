@@ -442,7 +442,7 @@
 * PowerShell [FxDependentWinDesktop](https://github.com/DandelionSprout/winget-dand/tree/main/manifests/m/Microsoft/PowerShell/FXDependentWinDesktop)/FxDependent (Set Microsoft.DotNet.Runtime.11(.x64) as a dependency. Pkgs have also locked off the PowerShell namespace because they couldn't handle that I know much better in every way than Team PowerShell.)
 * [Anubis TecharoHQ](https://github.com/DandelionSprout/winget-dand/tree/main/manifests/t/Techaro/Anubis)
 * Probably some stuff from `https://swcatalog•apple•com/content/catalogs/others/index-windows-1•sucatalog•gz`
-* * [VoiceOver Kit / iPodVoiceOver](https://github.com/DandelionSprout/winget-dand/tree/main/manifests/a/Apple/iPodVoiceOver) (Set iTunes as a dependency)
+* * [VoiceOver Kit / iPodVoiceOver](https://github.com/DandelionSprout/winget-dand/tree/main/manifests/a/Apple/iPodVoiceOver) (Set iTunes as a dependency; but even then throws `Validation-No-Executables`)
 * [Ubisoft Sharpmake](https://github.com/DandelionSprout/winget-dand/tree/main/manifests/u/Ubisoft/Sharpmake)
 * [Visual Studio Installer standalone](https://github.com/DandelionSprout/winget-dand/tree/main/manifests/m/Microsoft/VisualStudio/Installer) (Use the same InstallerUrl as Visual Studio Community, with the parameters `--installerOnly --quiet --norestart`)
 * Microsoft Administrative Templates (.admx) for Windows Server 2025
