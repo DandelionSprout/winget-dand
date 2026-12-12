@@ -435,6 +435,7 @@
 * Ventris bquenin
 * FreeDOS certain apps: FDISK, Format, Label, Move, xcopy, probably more
 * Punycode jonasbn
+* AbracaDABra
 
 ## Would likely work, hadn't Winget been dead (2020-26, rest in peace):
 * Stream Master
