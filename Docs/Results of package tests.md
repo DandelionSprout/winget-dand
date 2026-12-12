@@ -193,6 +193,7 @@
 * OneNote Virtual Printer
 * Microsoft.OneDrive.Photos
 * NESticle
+* Microsoft Visual Studio Setup WMI Provider
 
 ## Can't be silently installed:
 | App | Cause (if specific) | PackageUrl | Had pkgs PR
