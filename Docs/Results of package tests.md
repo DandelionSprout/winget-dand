@@ -46,8 +46,8 @@
 * Microsoft System Center Service Management Automation Runbook Worker (Requires manually setting SERVICEACCOUNT and SERVICEPASSWORD)
 * Microsoft System Center Virtual Machine Manager Client (Winget-pkgs can't silently install it)
 * Microsoft.DotNet.docfx (Post-installation error "Cannot find config file C:\(...)\docfx.json"; and also the absurd decision to lock off the entire `Microsoft.DotNet` namespace)
-* Microsoft.DotNet.Native.Framework.1.3 (No known Microsoft-owned distribution places for 1.3.24211.0; and also the absurd decision to lock off the entire `Microsoft.DotNet` namespace)
-* Microsoft.DotNet.Native.Runtime.1.7 (No known Microsoft-owned distribution places for 1.7.27422; `https://www.nuget.org/packages/Microsoft.Net.Native.Compiler/1.7.6` only has 1.7.25531; and also the absurd decision to lock off the entire `Microsoft.DotNet` namespace)
+* Microsoft.DotNet.Native.Framework.1.3 (No known Microsoft-owned distribution places for 1.3.24211.0; and also the absurd decision to lock off the entire `Microsoft.DotNet` namespace. Furthermore, Team .NET rejected the idea of a Microsoft.DotNet.Native.Framework(.2.2) in `https://github.com/dotnet/runtime/issues/139258`, making any further Native packages in pkgs impossible.)
+* Microsoft.DotNet.Native.Runtime.1.7 (No known Microsoft-owned distribution places for 1.7.27422; `https://www.nuget.org/packages/Microsoft.Net.Native.Compiler/1.7.6` only has 1.7.25531; and also the absurd decision to lock off the entire `Microsoft.DotNet` namespace. Furthermore, Team .NET rejected the idea of a Microsoft.DotNet.Native.Framework(.2.2) in `https://github.com/dotnet/runtime/issues/139258`, making any further Native packages in pkgs impossible.)
 * Microsoft.Edge.GameAssist (Team Edge decided that MV3 was a good idea. It is not.)
 * Microsoft.EnterpriseManagement.GatewayApprovalTool («Could not load file or assembly 'Microsoft.EnterpriseManagement.DataAccessLayer, (...)»)
 * Microsoft.HIS.2020.MigrationTool / Host Integration Server (Overly complicated to use)
@@ -130,6 +130,7 @@
 * Avast Secure Browser (Is MV3)
 * FreeCOM by FreeDOS (Its executable has the .com file extension instead of .exe)
 * WinMerge Context Menu Package ("Windows cannot install package WinMerge_1.0.8.0_neutral__(...) because it must be installed with an external location. (0x80070032)")
+* Microsoft Edge Beta ARM64 MSIX ("App installation failed with error message: Windows cannot install package Microsoft.MicrosoftEdge.Beta_(…)_arm64__8wekyb3d8bbwe because this package is not compatible with the device. The package can only be installed on the following device families: Windows.Core Windows.Holographic Windows.Xbox (0x80073cfd)")
 
 ## Entire companies that I myself would have my doubts about:
 * NVIDIA anything (Considering the 2026 megascandal, or perhaps magascandal, it's not tempting for me to add more of their apps). Ones with other problems on top of that:
