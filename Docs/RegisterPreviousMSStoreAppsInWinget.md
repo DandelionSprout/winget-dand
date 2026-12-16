@@ -231,13 +231,14 @@ This list aims to cover apps that are either pre-installed on fresh OS installs,
 * Apps whose publisher ID is `cw5n1h2txyewy`, except Windows Sandbox.
 * Canon Inkjet Print Utility
 * Cortana
-* Dolby AC-4 decoder for PC OEMs
+* Dolby AC-4 decoder for PC OEMs (9p7646qph1q0)
 * Facebook 1C2D851A
 * Flipgrid
 * Game Speech Window / Xbox Game Speech Window
 * Google Context Helper
 * Google Notification Helper
-* HEVC Video Extensions from Device Manufacturer
+* HEVC Video Extensions from Device Manufacturer (9N4WGH0Z6VHQ)
+* HopToDesk SendMenu (No known MS Store İD)
 * HP Designjet Print Experience
 * Intel® Graphics Control Panel
 * Intel® WiDi Media Share
@@ -256,21 +257,21 @@ This list aims to cover apps that are either pre-installed on fresh OS installs,
 * Mobile Plans
 * ms-teamsupdate
 * msteamsautostarter
-* OneDriveSync (OneDrive stub)
+* OneDriveSync (OneDrive stub) (No known MS Store İD)
 * OneNote for Windows 10
 * OneNote Virtual Printer
 * OutlookPWA
-* Paint.NET (Microsoft Store version)
+* Paint.NET (Microsoft Store version) (9NBHCS1LX4R0)
 * People / Microsoft
 * Pretty much all videogames except Minecraft Education and possibly Duolingo; see `https://github.com/microsoft/winget-cli/issues/5818`
 * Print 3D
 * reaConverter Context Menu Manager
 * SmartConnectExtInstaller
-* Store Experiences Host / Store Purchase App
+* Store Experiences Host / Store Purchase App (No known MS Store İD)
 * Tips / Microsoft Tips
 * Windows Maps
 * Windows Narrator Quick Start
-* Windows Security / SecHealthUI
+* Windows Security / SecHealthUI (No known MS Store İD)
 * Word Mobile
 * Xbox Console Companion
 * Xbox Game Bar Plugin
