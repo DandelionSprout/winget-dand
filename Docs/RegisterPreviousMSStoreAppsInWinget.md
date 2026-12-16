@@ -230,7 +230,7 @@ This list aims to cover apps that are either pre-installed on fresh OS installs,
 * 3D Viewer
 * Apps whose publisher ID is `cw5n1h2txyewy`, except Windows Sandbox.
 * Canon Inkjet Print Utility
-* Cortana
+* Cortana (9nffx4szz23l)
 * Dolby AC-4 decoder for PC OEMs (9p7646qph1q0)
 * Facebook 1C2D851A
 * Flipgrid
@@ -254,27 +254,27 @@ This list aims to cover apps that are either pre-installed on fresh OS installs,
 * Microsoft Solitaire Collection
 * Microsoft Windows App Runtime DynamicDependency LifetimeManager / DDLM
 * Mixed Reality Viewer
-* Mobile Plans
+* Mobile Plans (9nblggh5pnb1)
 * ms-teamsupdate
 * msteamsautostarter
 * OneDriveSync (OneDrive stub) (No known MS Store İD)
-* OneNote for Windows 10
+* OneNote for Windows 10 (9wzdncrfhvjl)
 * OneNote Virtual Printer
 * OutlookPWA
 * Paint.NET (Microsoft Store version) (9NBHCS1LX4R0)
-* People / Microsoft
+* People / Microsoft People (9nblggh10pg8)
 * Pretty much all videogames except Minecraft Education and possibly Duolingo; see `https://github.com/microsoft/winget-cli/issues/5818`
 * Print 3D
 * reaConverter Context Menu Manager
 * SmartConnectExtInstaller
 * Store Experiences Host / Store Purchase App (No known MS Store İD)
-* Tips / Microsoft Tips
-* Windows Maps
+* Tips / Microsoft Tips (9wzdncrdtbjj)
+* Windows Maps (9wzdncrdtbvb)
 * Windows Narrator Quick Start
 * Windows Security / SecHealthUI (No known MS Store İD)
 * Word Mobile
-* Xbox Console Companion
-* Xbox Game Bar Plugin
+* Xbox Console Companion (9wzdncrfjbd8)
+* Xbox Game Bar Plugin (No known MS Store İD)
 
 ## Notes
 * When the list was first made, I lacked time to look up the English names of some of them, so a few currently have their Norwegian names as placeholders.
