@@ -131,6 +131,7 @@
 * FreeCOM by FreeDOS (Its executable has the .com file extension instead of .exe)
 * WinMerge Context Menu Package ("Windows cannot install package WinMerge_1.0.8.0_neutral__(...) because it must be installed with an external location. (0x80070032)")
 * Microsoft Edge Beta ARM64 MSIX ("App installation failed with error message: Windows cannot install package Microsoft.MicrosoftEdge.Beta_(…)_arm64__8wekyb3d8bbwe because this package is not compatible with the device. The package can only be installed on the following device families: Windows.Core Windows.Holographic Windows.Xbox (0x80073cfd)")
+* ASUS "Utility supports MFP (Multi-function Peripheral, MFP or All-in-One Printer)" / ASUS Printer Setup Utility (Customised installer)
 
 ## Entire companies that I myself would have my doubts about:
 * NVIDIA anything (Considering the 2026 megascandal, or perhaps magascandal, it's not tempting for me to add more of their apps). Ones with other problems on top of that:
@@ -431,7 +432,6 @@
 * GhostPCL
 * GhostXPS
 * Gammu standard (Set ShiningLight.OpenSSL.LTS.Light as a dependency)
-* ASUS "Utility supports MFP (Multi-function Peripheral, MFP or All-in-One Printer)"
 * Ventris bquenin
 * FreeDOS certain apps: FDISK, Format, Label, Move, xcopy, probably more
 * Punycode jonasbn
