@@ -162,7 +162,6 @@
 * Microsoft SQL Server 2019 LocalDB (No known standalone installer URL)
 * Microsoft Windows Application Compatibility Fix Database
 * Microsoft WindowsWorkload pretty much anything
-* MyNextBase Player (Unclear if any installer URLs still exist)
 * Nahimic 2 ("All access to this object has been disabled")
 * Mono ≥6.14.1 by WineHQ
 * NinjaOne (No known installer URLs)
@@ -436,6 +435,7 @@
 * FreeDOS certain apps: FDISK, Format, Label, Move, xcopy, probably more
 * Punycode jonasbn
 * AbracaDABra
+* MyNextBase Player
 
 ## Would likely work, hadn't Winget been dead (2020-26, rest in peace):
 * Stream Master
