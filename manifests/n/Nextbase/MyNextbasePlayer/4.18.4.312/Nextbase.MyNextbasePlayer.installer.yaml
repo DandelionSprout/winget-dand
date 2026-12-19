@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Nextbase.MyNextbasePlayer
+PackageVersion: 4.18.4.312
+ReleaseDate: 2026-02-04
+InstallerType: nullsoft
+Installers:
+- Architecture: x86
+  InstallerUrl: https://cdn.nextbase.co.uk/updates/EDFF80AB-EFBD-4D21-A35D-5A4E94627FB7/MyNextbase_Player_Setup_4.18.4.exe
+  InstallerSha256: 46D37B77B9B5E9F52AAC86C32B4454FAB7015E620E808169578F13BB6E90A5C6
+  ProductCode: b281213e-ef29-5929-a167-508488743bd5
+  AppsAndFeaturesEntries:
+  - ProductCode: b281213e-ef29-5929-a167-508488743bd5
+ManifestType: installer
+ManifestVersion: 1.28.0
