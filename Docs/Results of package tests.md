@@ -133,6 +133,7 @@
 * Microsoft Edge Beta ARM64 MSIX ("App installation failed with error message: Windows cannot install package Microsoft.MicrosoftEdge.Beta_(…)_arm64__8wekyb3d8bbwe because this package is not compatible with the device. The package can only be installed on the following device families: Windows.Core Windows.Holographic Windows.Xbox (0x80073cfd)")
 * ASUS "Utility supports MFP (Multi-function Peripheral, MFP or All-in-One Printer)" / ASUS Printer Setup Utility (Customised installer)
 * Microsoft Edge Update Setup, as seen on `https://edgeupdates•microsoft•com/api/products/` ("Unknown installer error")
+* TrumpBsAlert (While it has no problems running on my PC, it crashes during startup when run in Windows Sandbox for unclear reasons)
 
 ## Entire companies that I myself would have my doubts about:
 * NVIDIA anything (Considering the 2026 megascandal, or perhaps magascandal, it's not tempting for me to add more of their apps). Ones with other problems on top of that:
