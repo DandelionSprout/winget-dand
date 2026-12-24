@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Z-Library.Z-Library
+PackageVersion: 3.3.3.91
+PackageLocale: en
+Publisher: Z-Library
+PackageName: Z-Library
+PackageUrl: https://z-library.sk/z-access
+License: Freeware
+Copyright: © 2026 Deniz Terzi
+ShortDescription: Say goodbye to the hassle of searching for a working website link, as our desktop launcher takes care of everything for you. What's more, it operates seamlessly over TOR, ensuring uninterrupted access to the library.
+Moniker: z-library
+Tags:
+- zlibrary
+- e-books
+- ebooks
+- library-access
+- tor-network
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

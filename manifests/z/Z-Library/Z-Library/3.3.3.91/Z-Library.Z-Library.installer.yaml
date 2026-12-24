@@ -1,0 +1,12 @@
+# Created using wingetcreate 1.28.1.0
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Z-Library.Z-Library
+PackageVersion: 3.3.3.91
+InstallerType: nullsoft
+Installers:
+- Architecture: x86
+  InstallerUrl: https://s3proxy-alp.cdn-zlib.sk/swfs_second_public_files/soft/desktop/Z-Library-latest.exe
+  InstallerSha256: 9373B3DE16C463B325B50E284AD3D8D98172661A48F823C69B9C0B479773EBCD
+ManifestType: installer
+ManifestVersion: 1.28.0
