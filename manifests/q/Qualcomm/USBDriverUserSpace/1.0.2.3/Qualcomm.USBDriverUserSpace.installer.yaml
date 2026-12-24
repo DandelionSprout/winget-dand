@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Qualcomm.USBDriverUserSpace
+PackageVersion: 1.0.2.3
+ReleaseDate: 2026-11-10
+InstallerType: zip
+NestedInstallerType: exe
+UpgradeBehavior: uninstallPrevious
+Installers:
+- Architecture: x64
+  NestedInstallerFiles:
+  - RelativeFilePath: qcom_usb_userspace_drivers_x64.exe
+  InstallerUrl: https://apigwx-aws.qualcomm.com/qsc/public/v1/api/download/software/tools/Qualcomm_Userspace_Driver/Windows/1.0.2.3/qcom_usb_userspace_drivers_1.0.2.3.zip
+  InstallerSha256: 54E299947E30948EECA7D3BB976473A8EB8334A4E9730EA778FFBC5F331F5573
+  ProductCode: Qualcomm USB Drivers
+  UnsupportedOSArchitectures:
+  - arm64
+- Architecture: x86
+  NestedInstallerFiles:
+  - RelativeFilePath: qcom_usb_userspace_drivers_x86.exe
+  InstallerUrl: https://apigwx-aws.qualcomm.com/qsc/public/v1/api/download/software/tools/Qualcomm_Userspace_Driver/Windows/1.0.2.3/qcom_usb_userspace_drivers_1.0.2.3.zip
+  InstallerSha256: 54E299947E30948EECA7D3BB976473A8EB8334A4E9730EA778FFBC5F331F5573
+  ProductCode: Qualcomm USB Drivers
+  UnsupportedOSArchitectures:
+  - x64
+  - arm64
+- Architecture: arm64
+  NestedInstallerFiles:
+  - RelativeFilePath: qcom_usb_userspace_drivers_arm64.exe
+  InstallerUrl: https://apigwx-aws.qualcomm.com/qsc/public/v1/api/download/software/tools/Qualcomm_Userspace_Driver/Windows/1.0.2.3/qcom_usb_userspace_drivers_1.0.2.3.zip
+  InstallerSha256: 54E299947E30948EECA7D3BB976473A8EB8334A4E9730EA778FFBC5F331F5573
+  ProductCode: Qualcomm USB Drivers
+AppsAndFeaturesEntries:
+- ProductCode: Qualcomm USB Drivers
+  DisplayName: Qualcomm USB Userspace Drivers
+  Publisher: Qualcomm Technologies, Inc.
+- ProductCode: Qualcomm USB Driver user space
+  Publisher: Qualcomm Technologies, Inc.
+ManifestType: installer
+ManifestVersion: 1.28.0

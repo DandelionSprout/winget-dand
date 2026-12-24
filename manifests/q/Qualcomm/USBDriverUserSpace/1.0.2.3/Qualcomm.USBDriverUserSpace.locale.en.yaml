@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Qualcomm.USBDriverUserSpace
+PackageVersion: 1.0.2.3
+PackageLocale: en
+Publisher: Qualcomm
+PackageName: Qualcomm USB Userspace Drivers
+PackageUrl: https://softwarecenter.qualcomm.com/catalog/item/Qualcomm_Userspace_Driver
+License: Freeware
+ShortDescription: Also known as «Qualcomm USB Driver user space». Provides logical representations of Qualcomm® chipset-enabled mobile devices over USB connection.
+Moniker: qualcommusbdriver
+Tags:
+- qualcomm-usb-userspace-drivers
+- qualcommusbuserspacedrivers
+- qualcomm-usb-driver-user-space
+- qualcommusbdriveruserspace
+- qualcomm-usb-host-drivers
+- qcfilter.inf
+- qcadb.inf.inf
+- qcmdmlib.inf
+- qcerlib.inf
+- qcwwanlib.inf
+- qdblib.inf
+ReleaseNotesUrl: https://apigwx-aws.qualcomm.com/qsc/public/v1/api/download/software/tools/Qualcomm_Userspace_Driver/Windows/1.0.2.3/release-notes/ReleaseNotes.md
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
