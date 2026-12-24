@@ -1,4 +1,5 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+# Should probably until https://github.com/microsoft/winget-pkgs/pull/437054 has been merged, to present a stronger case for adding this package too.
 
 PackageIdentifier: Qualcomm.USBDriverUserSpace
 PackageVersion: 1.0.2.3
