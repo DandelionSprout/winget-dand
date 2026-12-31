@@ -135,6 +135,7 @@
 * Microsoft Edge Update Setup, as seen on `https://edgeupdates•microsoft•com/api/products/` ("Unknown installer error")
 * TrumpBsAlert (While it has no problems running on my PC, it crashes during startup when run in Windows Sandbox for unclear reasons)
 * Voicemod (Installer is behind a login)
+* AnWave (.rar file)
 
 ## Entire companies that I myself would have my doubts about:
 * NVIDIA anything (Considering the 2026 megascandal, or perhaps magascandal, it's not tempting for me to add more of their apps). Ones with other problems on top of that:
