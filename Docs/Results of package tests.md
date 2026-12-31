@@ -360,6 +360,7 @@
 * Badgy Premium Suite 2 (1〜2 hours)
 * Klim Test Fonts
 * Eclipso Toolbox (+ Can't be silently installed)
+* DaVinci Resolve
 
 ## HTTP "Forbidden" or similar:
 * AltDVB
