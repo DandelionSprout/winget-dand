@@ -477,3 +477,4 @@
 * Anything related to Forgejo and Codeberg (Turns out their leaders are **those** kinds of Linux fans). Also includes at least some of the apps hosted there, such as:
 * * Nano Boy Advance
 * AOC Agon G-Menu (PRC app according to its hosting domain tpv-techCOM)
+* Wuthering Waves (PRC app)
