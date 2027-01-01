@@ -1,4 +1,4 @@
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: Intel.SetupChipset
 PackageVersion: 10.1.20658.8883
@@ -8,6 +8,7 @@ PackageName: SetupChipset
 PackageUrl: https://www.intel.com/content/www/us/en/download/19347/chipset-inf-utility.html
 License: Freeware
 Copyright: © 2026 Intel Corporation
+PrivacyUrl: https://www.intel.com/content/www/us/en/privacy/intel-privacy-notice.html
 ShortDescription: Installs drivers for various Intel CPUs.
 Moniker: setupchipset
 Tags:
@@ -26,4 +27,4 @@ Tags:
 - lpsdhost.inf
 - hsdhost.inf
 ManifestType: defaultLocale
-ManifestVersion: 1.12.0
+ManifestVersion: 1.28.0
