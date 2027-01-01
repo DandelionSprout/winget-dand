@@ -1,4 +1,5 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+# Submitted to pkgs: https://github.com/microsoft/winget-pkgs/pull/524672
 
 PackageIdentifier: Asus.RouterFirmwareRestoration
 PackageVersion: 2.1.0.3
