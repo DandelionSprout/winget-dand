@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SquareEnix.FinalFantasyXIV.Benchmark
+PackageVersion: 1
+ReleaseDate: 
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: 
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://download.finalfantasyxiv.com/T0f3lA1iH5IE2aR0/ffxiv-evercold-bench.zip
+  InstallerSha256: 
+ManifestType: installer
+ManifestVersion: 1.28.0
