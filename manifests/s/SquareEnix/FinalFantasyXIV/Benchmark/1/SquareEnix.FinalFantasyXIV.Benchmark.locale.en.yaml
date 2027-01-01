@@ -5,9 +5,9 @@ PackageVersion: "1"
 PackageLocale: en
 Publisher: Square Enix
 PackageName: 'Final Fantasy XIV: Official Benchmark'
-PackageUrl: https://na.finalfantasyxiv.com/benchmark/
+PackageUrl: https://eu.finalfantasyxiv.com/benchmark/
 License: Freeware
-PrivacyUrl: https://www.square-enix-games.com/en_US/documents/privacy
+PrivacyUrl: https://www.square-enix-games.com/en_GB/documents/privacy
 ShortDescription: See how well FINAL FANTASY XIV will run on your PC. This official benchmark uses actual maps and playable characters to rate your PC and its performance. A character creator is also included, letting you see a playable character as they'll appear in-game.
 Description: |
   See just how well FINAL FANTASY XIV will run on your computer. This official benchmark software uses actual maps and playable characters to assign a score to your PC and rate its performance. A character creation tool is also included, allowing you to view a playable character as they will appear in-game.
