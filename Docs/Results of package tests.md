@@ -384,6 +384,7 @@
 * * AMD Software: Adrenalin Edition
 * * ♪ AMD Chipset Drivers (Almost certainly "InternetOpenUrl() failed.")
 * * AMD Cleanup Utility ("InternetOpenUrl() failed.")
+* Z-Library
 
 ## Self-extracting 7Z-s disguised as .exe-s:
 * Microsoft Endpoint Community Manager (Self-extracting 7Z)
