@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
-PackageIdentifier: SquareEnix.FinalFantasyXIV.DawntrailBenchmark
+PackageIdentifier: SquareEnix.FinalFantasyXIV.Benchmark
 PackageVersion: "1"
 PackageLocale: en
 Publisher: Square Enix
