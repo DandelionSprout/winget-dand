@@ -6,12 +6,17 @@ PackageLocale: en
 Publisher: Hytto
 PackageName: Lovense OBS Toolset
 PackageUrl: https://www.lovense.com/cam-model/guides/Written-Guides/Installation-Guides/Lovense-OBS-Toolset
+PrivacyUrl: https://www.lovense.com/privacy-policy
 License: Freeware
-ShortDescription: fff
+ShortDescription: OBS Studio plugin for Lovense devices.
 Moniker: lovenseobstoolset
 Tags:
 - lovense-obs-toolset
 - obs-studio-plugin
 - obsstudioplugin
+- obs-plugin
+- obsplugin
+- cam-model-extension
+- cammodelextension
 ManifestType: defaultLocale
 ManifestVersion: 1.28.0
